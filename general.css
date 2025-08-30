@@ -1,0 +1,26 @@
+.m0a {
+    margin: 0 auto;
+}
+
+.fixed {
+    width: 1024px;
+}
+
+.liquid {
+    width: 90%;
+}
+
+.hybrid {
+    width: 95%;
+    max-width: 1400px;
+    min-width: 540px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid {
+    display: grid;
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA LIGA EA SPORTS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../amplades.css">
+    <link rel="stylesheet" href="../general.css">
+    <link rel="shortcut icon" href="../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="hybrid row m0a">
+            <div id="laliga">
+                <img src="../assets/laliga.png" alt="La Liga EA SPORTS">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">INICI</a></li>
+                    <li><a href="/equipos/plantillas.html">PLANTILLES</a></li>
+                    <li><a href="/Clasificaciones/clasificaciones.html">CLASSIFICACIÓ</a></li>
+                    <li><a href="/Resultados/Resultados.html">RESULTATS</a></li>
+                    <li><a href="#formulari">FORMULARI ALTA</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="info_general">
+        <div class="hybrid m0a row">
+            <!-- ULTIMS PARTITS -->
+            <article id="ultims_partits" class="w30">
+                <h3>ÚLTIMS PARTITS</h3>
+                <div class="row">
+                    <img src="../assets/laliga_escudos/atlmadrid.png" alt="Atlético de Madrid">
+                    <p>3-0</p>
+                    <img src="../assets/laliga_escudos/realsociedad.png" alt="Real Sociedad">
+                </div >
+                <div class="row">
+                    <img src="../assets/laliga_escudos/barcelona.png" alt="Futbol Club Barcelona">
+                    <p>5-0</p>
+                    <img src="../assets/laliga_escudos/realmadrid.png" alt="Real Madrid Club de Fútbol">
+                </div>
+            </article>
+            
+            <!-- PROXIMS PARTITS -->
+            <article id="propers_partits" class="w30">
+                <h3>PROPERS PARTITS</h3>
+                <div class="row">
+                    <img src="../assets/laliga_escudos/realmadrid.png" alt="Real Madrid Club de Fútbol">
+                    <p> VS </p>
+                    <img src="../assets/laliga_escudos/atlmadrid.png" alt="Atlético de Madrid">
+                </div>
+                <div class="row">
+                    <img src="../assets/laliga_escudos/sevilla.png" alt="Sevilla Fútbol Club">
+                    <p> VS </p>
+                    <img src="../assets/laliga_escudos/barcelona.png" alt="Futbol Club Barcelona">
+                </div>
+            </article>
+
+            <!-- MILLORS JUGADES -->
+            <article id="millors_jugades" class="w30">
+                <h3>MILLORS JUGADES</h3>
+                <img src="../assets/jugada.jpeg" alt="Lamine Yamal gol vs Real Madrid">
+            </article>
+        </div>
+    </section>
+
+
+    <section id="plantilles">
+        <h2 class="hybrid m0a">PLANTILLES DELS EQUIPS</h2>
+        <div class="hybrid m0a row">
+            <script src="js/general.js"></script>
+            <!-- PLANTILLA FC BARCELONA -->
+            <article id="plantilla_fcb" class="w30">
+                <h3>FC BARCELONA</h3>
+                <img id="escutFCB" style="width: 60px;" alt="Escut FC Barcelona">
+                <div class="row"><p id="misterFCB"></p></div>
+                <script src="js/fcb.js"></script>
+            </article>
+
+            <!-- PLANTILLA REAL MADRID CF -->
+            <article id="plantilla_rm" class="w30">
+                <h3>REAL MADRID CF</h3>
+                <img id="escutRM" style="width: 60px;" alt="Escut Real Madrid">
+                <div class="row"><p id="misterRM"></p></div>
+                <script src="js/rm.js"></script>
+            </article>
+
+            <!-- PLANTILLA REAL MADRID CF -->
+            <article id="plantilla_am" class="w30">
+                <h3>ATLÉTICO DE MADRID</h3>
+                <img id="escutAM" style="width: 60px;" alt="Escut Atlético de Madrid">
+                <div class="row"><p id="misterAM"></p></div>
+                <script src="js/am.js"></script>
+            </article>
+        </div>
+        <div id="veure_mes" class="hybrid m0a row">
+            <a href="/equipos/plantillas.html"><button>VEURE MÉS EQUIPS</button></a>
+        </div>
+    </section>
+
+
+    <section id="classificacio">
+        <h2 class="hybrid m0a">CLASSIFICACIÓ DE LA LLIGA</h2>
+        <div class="hybrid m0a row">
+
+            <!-- CLASSIFICACIO -->
+            <article id="classificacio_lliga" class="w30">
+                <h3 class="row">LA LIGA EA SPORTS</h3>
+                <div class="row">
+                    <table>
+                        <tr>
+                            <th class="pos">P.</th>
+                            <th class="equip">Equips</th>
+                            <th class="punts">Punts</th>
+                        </tr>
+                        <tr>
+                            <td class="pos" style="background-color: rgba(255, 255, 0, 0.438);">1</td>
+                            <td class="equip">FC Barcelona</td>
+                            <td class="punts">104</td>
+                        </tr>
+                        <tr>
+                            <td class="pos champions">2</td>
+                            <td class="equip">Atl Madrid</td>
+                            <td class="punts">91</td>
+                        </tr>
+                        <tr>
+                            <td class="pos champions">3</td>
+                            <td class="equip">Real Madrid CF</td>
+                            <td class="punts">88</td>
+                        </tr>
+                        <tr>
+                            <td class="pos champions">4</td>
+                            <td class="equip">Real Sociedad</td>
+                            <td class="punts">76</td>
+                        </tr>
+                        <tr>
+                            <td class="pos europa">5</td>
+                            <td class="equip">Valencia CF</td>
+                            <td class="punts">74</td>
+                        </tr>
+                        <tr>
+                            <td class="pos">6</td>
+                            <td class="equip">Girona FC</td>
+                            <td class="punts">70</td>
+                        </tr>
+                    </table>
+                </div>
+            </article>
+
+            <!-- MÀXIMS GOLEJADORS -->
+            <article id="max_golejadors" class="w30">
+                <h3 class="row">MÀXIMS GOLEJADORS</h3>
+                <div class="row">
+                    <table>
+                    <tr>
+                        <th>Jugadors</th>
+                        <th>Gols</th>
+                    </tr>
+                    <tr>
+                        <td class="jugador">Lamine Yamal</td>
+                        <td class="gols">34</td>
+                    </tr>
+                    <tr>
+                        <td class="jugador">Vinicius Junior</td>
+                        <td class="gols">23</td>
+                    </tr>
+                    <tr>
+                        <td class="jugador">Antoine Griezman</td>
+                        <td class="gols">19</td>
+                    </tr>
+                    <tr>
+                        <td class="jugador">Mikel Oyarzabal</td>
+                        <td class="gols">17</td>
+                    </tr>
+                    <tr>
+                        <td class="jugador">Iñaki Williams</td>
+                        <td class="gols">16</td>
+                    </tr>
+                    <tr>
+                        <td class="jugador">Kike García</td>
+                        <td class="gols">14</td>
+                    </tr>
+                </table>
+                </div>
+            </article>
+
+        </div>
+        <div id="veure_mes" class="hybrid m0a row">
+            <a href="/Clasificaciones/clasificaciones.html"><button>VEURE MÉS</button></a>
+        </div>
+    </section>
+
+    <section id="formulari">
+        <h2 class="hybrid m0a">FORMULARI D'ALTA DE JUGADORS / ENTRENADORS</h2>
+        <div class="row">
+            <article id="form" class="w40 row">
+                <form>
+                    <table style="width: 90%; padding: 0px 10px 20px 0px;">
+                        <tr>
+                            <td colspan="2"><input type="text" placeholder="Nom"></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input list="tipus" name="tipus" placeholder="Jugador / Entrenador">
+                                <datalist id="tipus">
+                                    <option value="Jugador"></option>
+                                    <option value="Entrenador"></option>
+                                </datalist>
+                            </td>
+                            <td>
+                                <input list="tipusJ" name="tipusJ" placeholder="Tipus de jugador">
+                                <datalist id="tipusJ">
+                                    <option value="Porter"></option>
+                                    <option value="Defensa"></option>
+                                    <option value="Migcampista"></option>
+                                    <option value="Davanter"></option>
+                                </datalist>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><input type="number" placeholder="Alçada cm"></td>
+                            <td><input type="number" placeholder="Pes kg"></td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 5px;"><p>Data naixement:</p><input type="date"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <input list="equips" name="equips" placeholder="Equip destí">
+                                <datalist id="equips">
+                                    <script src="form.js"></script>
+                                </datalist>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><input id="sendmessage" type="submit" value="Send a message" style="cursor: pointer;"></td>
+                        </tr>
+                    </table>
+                </form>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <div class="hybrid m0a row">
+            <img src="../assets/footer/footer.png" style="width: 100px;" alt="La Liga EA SPORTS">
+            <div id="partners" class="row">
+                <img src="../assets/footer/dazn.png" alt="Logo dazn">
+                <img src="../assets/footer/ealogo.webp" alt="Logo dazn">
+                <img src="../assets/footer/movistar+.png" alt="Logo dazn">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300&family=Viga&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@600&display=swap');
+
+/*     NARANJA: rgb(255, 75, 68)      */
+
+body {margin: 0 auto;}
+
+/* TITOLS */
+h1, h2, h3{color: white;}
+
+/* HEADER */
+header{
+    background-color: black;
+    font-family: 'Assistant', sans-serif;
+}
+
+header > div{
+    align-items: center;
+    justify-content: space-between;
+}
+
+header #laliga img {
+    width: 30%;
+}
+
+header nav ul li{ 
+    display: inline;  
+    padding: 0px 15px 0px 15px;
+    gap: 20px; 
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li a {
+    display: inline;
+    margin: 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+
+header nav ul li a:hover {
+    flex-direction: row;
+    color: rgb(255, 75, 68);
+    font-weight: bold;
+    text-decoration:underline;
+}
+
+
+/* GENERAL */
+section#info_general{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-weight: bold;
+    background-color: rgb(255, 75, 68);
+    transition: 1s all;
+}
+
+section#info_general h3{
+    margin-top: 0;
+    font-size: 20px;
+    transition: 1s all;
+}
+
+section#info_general p{
+    margin: 0 auto;
+    font-size: 35px;
+    transition: 1s all;
+}
+
+section#info_general > div{
+    justify-content: center;
+    color: white;
+}
+
+section#info_general article{
+    background-color: rgb(255, 80, 70);
+    border: 1px solid rgb(255, 75, 68);
+    padding: 30px;
+    padding-bottom: 0;
+    font-family: 'Assistant', sans-serif;
+    width: 20%;
+    transition: 1s all;
+    cursor: pointer;
+}
+
+section#info_general article:hover{
+    padding: 30px;
+    font-size: 40px;
+    border: 5px solid rgb(230, 75, 68);
+}
+
+section#info_general article:hover h3{
+    font-size: 25px;
+}
+section#info_general article:hover p{
+    font-size: 50px;
+}
+section#info_general article:hover img{
+    width: 100px;
+}
+
+section#info_general article div{
+    padding: 15px 0px 15px 0px;
+    align-items: center;
+}
+
+section#info_general article img {
+    width: 80px;
+    transition: 1s all;
+}
+
+section#info_general article#ultims_partits{
+    margin-right: 20px;
+}
+
+section#info_general article#propers_partits{
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+section#info_general article#millors_jugades{
+    margin-left: 20px;
+    transition: 1s all;
+}
+
+section#info_general article#millors_jugades img{
+    width: 100%;
+    transition: 1s all;
+}
+
+section#info_general article#millors_jugades:hover {
+    padding: 30px;
+    padding-right: 50px;
+}
+
+section#info_general article#millors_jugades:hover img{
+    width: 110%;
+}
+
+/* formato para los escudos*/
+#escudos-container{
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+ 
+.boton-escudo {
+    display: flex;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+
+.escudos{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: row; 
+}
+
+.escudos img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.escudos img:hover {
+    transform: scale(1.1);  
+}
+
+.escudos h2{
+    color: rgb(37, 36, 36);
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 10px;
+    font-family: 'Assistant', sans-serif;
+    text-align: center;
+}
+
+
+/*Formato para los equipos*/
+/* Estilos generales para los equipos */
+#equiposJugadores {
+    padding: 20px;
+    border-top: 1px solid #ccc;
+}
+
+#equiposJugadores div {
+    align-items: center;
+}
+
+.equipo {
+    padding-top: 100px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 100px;
+    border-bottom: 1px solid #ccc;
+}
+
+.nomEscut{
+    width: 10%;
+}
+
+.jugadors {
+    text-align: center;
+    width: 60%;
+    justify-content: space-between;
+}
+
+.entrenador {
+    text-align: center;
+    width: 20%;
+}
+
+/* Estilos generales para los títulos */
+.equipo h2{
+    width: 100%;
+    text-align: center;
+    color: #010d18;
+    letter-spacing: 2px;
+    font-size: 1em;
+    margin: 0;
+    font-family: 'Assistant', sans-serif;
+    font-weight: bold;
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Tamaño y espaciado de los escudos */
+.equipo img{
+    width:150px;
+    height: 150px;
+}
+
+.nomEscut img {
+    width: 100%;
+    height: 100%;
+}
+
+.jugadors {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+
+/* Contenedor del entrenador */
+.entrenador img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* Estilos del nombre del entrenador */
+.entrenador p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2em;
+    font-weight: 800;
+    color: #000000;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.1);    
+    text-align: center;
+}
+
+
+/* Efecto hover en las imágenes */
+img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* Estilos de los textos de los jugadores */
+.jugadors p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    margin: 0;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1em;
+    font-family: 'Assistant', sans-serif;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #ee8686;
+    border-top: 2px solid rgb(213, 19, 19);
+    padding: 1rem;
+}
+
+footer >div {
+    justify-content: space-between;
+}
+
+#partners {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+#partners img {
+    width: 50px; 
+    height: auto;
+}
+
+
+
+
+
+
+
+
+

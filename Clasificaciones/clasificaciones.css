@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300&family=Viga&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@600&display=swap');
+
+/*     NARANJA: rgb(255, 75, 68)      */
+
+body {margin: 0 auto;}
+
+/* TITOLS */
+h1, h2, h3{color: white;}
+
+/* HEADER */
+header{
+    background-color: black;
+    font-family: 'Assistant', sans-serif;
+}
+
+header > div{
+    align-items: center;
+    justify-content: space-between;
+}
+
+header #laliga img {
+    width: 30%;
+}
+
+header nav ul li{ 
+    display: inline;
+    
+    padding: 0px 15px 0px 15px;
+    gap: 20px; 
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li a {
+    display: inline;
+    margin: 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+
+header nav ul li a:hover {
+    flex-direction: row;
+    color: rgb(255, 75, 68);
+    font-weight: bold;
+    text-decoration:underline;
+}
+
+
+/* GENERAL */
+section#info_general{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-weight: bold;
+    background-color: rgb(255, 75, 68);
+    transition: 1s all;
+}
+
+section#info_general h3{
+    margin-top: 0;
+    font-size: 20px;
+    transition: 1s all;
+}
+
+section#info_general p{
+    margin: 0 auto;
+    font-size: 35px;
+    transition: 1s all;
+}
+
+section#info_general > div{
+    justify-content: center;
+    color: white;
+}
+
+section#info_general article{
+    background-color: rgb(255, 80, 70);
+    border: 1px solid rgb(255, 75, 68);
+    padding: 30px;
+    padding-bottom: 0;
+    font-family: 'Assistant', sans-serif;
+    width: 20%;
+    transition: 1s all;
+    cursor: pointer;
+}
+
+section#info_general article:hover{
+    padding: 30px;
+    font-size: 40px;
+    border: 5px solid rgb(230, 75, 68);
+}
+
+section#info_general article:hover h3{
+    font-size: 25px;
+}
+section#info_general article:hover p{
+    font-size: 50px;
+}
+section#info_general article:hover img{
+    width: 100px;
+}
+
+section#info_general article div{
+    padding: 15px 0px 15px 0px;
+    align-items: center;
+}
+
+section#info_general article img {
+    width: 80px;
+    transition: 1s all;
+}
+
+section#info_general article#ultims_partits{
+    margin-right: 20px;
+}
+
+section#info_general article#propers_partits{
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+section#info_general article#millors_jugades{
+    margin-left: 20px;
+    transition: 1s all;
+}
+
+section#info_general article#millors_jugades img{
+    width: 100%;
+    transition: 1s all;
+}
+
+section#info_general article#millors_jugades:hover {
+    padding: 30px;
+    padding-right: 50px;
+}
+
+section#info_general article#millors_jugades:hover img{
+    width: 110%;
+}
+
+
+#clasificaciones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.laliga{
+    display: flex;
+    justify-content: center;  
+    padding: 20px; 
+    flex-wrap: wrap;  
+    gap: 20px;  
+    max-width: 90%;  
+    margin: auto;  
+}
+
+.laliga article{
+    width: auto; 
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-family: 'Assistant', sans-serif;
+    
+}
+
+td[colspan="5"] {
+    color: rgb(37, 36, 36);
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 10px;
+    font-family: 'Assistant', sans-serif;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #ee8686;
+    border-top: 2px solid rgb(213, 19, 19);
+    padding: 1rem;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.hybrid {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    justify-content: space-between;
+    gap: 20px; 
+}
+
+#partners {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+#partners img {
+    width: 50px; 
+    height: auto;
+}
